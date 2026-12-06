@@ -1,8 +1,8 @@
 # Vibe Check — make.fun entry
 
-![Vibe Check](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)
-![Rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/yappp4/vibe-check-yapp/rank.svg)
-![Reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/yappp4/vibe-check-yapp/reward.svg)
+[![Vibe Check](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
+[![Rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/yappp4/vibe-check-yapp/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard)
+[![Reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/yappp4/vibe-check-yapp/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
 
 One funny, specific line naming the vibe this codebase gives off — written by
 the codebase itself. `main.py` is a single file with one job: it writes one
